@@ -1,11 +1,5 @@
 # Website van Allard Strijker
 
-Statische versie van [www.allardstrijker.nl](https://www.allardstrijker.nl/), met de vormgeving van [Prompts](https://prompts.allardstrijker.nl/) en [Algemene vaardigheden](https://allardstrijker.github.io/21ev/).
+Bewerk de cursuspagina’s als Markdown in de map `content`. Via een icoon op de site open je het bijbehorende bestand in GitHub Dev. De instellingen boven aan elk bestand bepalen de paginatitel, publicatielink, leesvolgorde en het blok met onderwerpen.
 
-De startpagina staat in `index.html`. De andere pagina’s hebben elk een eigen map. Alle pagina’s gebruiken `style.css` en `site.js`. De afbeeldingen zitten in `assets`.
-
-Start lokaal `python3 -m http.server` in deze map en open `http://localhost:8000/`.
-
-GitHub Pages publiceert de hoofdmap van `main`.
-
-[Bekijk de gepubliceerde website](https://allardstrijker.github.io/website/).
+GitHub Pages gebruikt Jekyll om wijzigingen op `main` te publiceren. De gedeelde opmaak staat in `_layouts/course.html` en `style.css`. De zoekindex wordt tijdens de publicatie opgebouwd uit de Markdownpagina’s.
