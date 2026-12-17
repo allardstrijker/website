@@ -20,9 +20,9 @@ topics: [{"href": "#ai-en-toetsing", "label": "AI en toetsing", "icon": "/assets
 
 <span id="h.midqlsu62r6z"></span>
 
-## [AI en toetsing](<https://aitoetsing.allardstrijker.nl/>) {#ai-en-toetsing}
+## [AI en toetsing](<https://allardstrijker.github.io/toetsingai/>) {#ai-en-toetsing}
 
-Ik werk sinds 2021 bij[Saxion](<https://www.saxion.nl/>) en houd me daar bezig met [kunstmatige intelligentie (AI)](<https://dgai.allardstrijker.nl/>),[digitale geletterdheid](<https://dg.allardstrijker.nl/>), toetsing en curriculumontwikkeling. Mijn werk richt zich op *advisering*, *onderzoek*, *docentprofessionalisering* en *beleidsvorming*. Binnen het thema[toetsing ligt de nadruk op het gebruik van AI](<https://aitoetsing.allardstrijker.nl/>), de formatieve en summatieve functie van toetsen, en hoe deze zo ontwikkelingsgericht en geïntegreerd mogelijk ingezet kunnen worden.
+Ik werk sinds 2021 bij[Saxion](<https://www.saxion.nl/>) en houd me daar bezig met [kunstmatige intelligentie (AI)](<https://allardstrijker.github.io/DGAI2026/>),[digitale geletterdheid](<https://dg.allardstrijker.nl/>), toetsing en curriculumontwikkeling. Mijn werk richt zich op *advisering*, *onderzoek*, *docentprofessionalisering* en *beleidsvorming*. Binnen het thema[toetsing ligt de nadruk op het gebruik van AI](<https://allardstrijker.github.io/toetsingai/>), de formatieve en summatieve functie van toetsen, en hoe deze zo ontwikkelingsgericht en geïntegreerd mogelijk ingezet kunnen worden.
 
 </div>
 
@@ -64,23 +64,3 @@ In 2004 promoveerde ik op het onderwerp[*“Hergebruik van leerobjecten in conte
 ## Opleiding en begin carrière {#opleiding-en-begin-carriere}
 
 Ik studeerde in 1997 af aan de[Universiteit Twente](<https://www.utwente.nl/>) bij de faculteit Toegepaste Onderwijskunde. Na mijn afstuderen werkte ik daar aan het ontwerp en de ontwikkeling van de elektronische leeromgeving[TeleTOP®](<https://www.slideshare.net/slideshow/strijker-a-2001-teletop-and-reuse/1071797>), die breed werd ingezet in het hoger onderwijs, het voortgezet onderwijs en het bedrijfsleven (waaronder Shell). TeleTOP vormde later de basis voor de leeromgeving[Its Learning](<https://www.itslearning.com/>).
-
-[AI en Toetsing](<https://aitoetsing.allardstrijker.nl/>)
-
-[Digitale geletterdheid en AI](<https://dgai.allardstrijker.nl/>)
-
-[Digitale geletterdheid](<https://dg.allardstrijker.nl/>)
-
-[Prompts voorbeelden](<https://gptaday.allardstrijker.nl/>)
-
-[Kunstmatige intelligentie](<https://dgai.allardstrijker.nl/>)
-
-[Blog](<https://blog.allardstrijker.nl/>)
-
-[Generieke vaardigheden](<https://allardstrijker.github.io/21ev/>)
-
-[Curriculumontwikkeling](<https://curriculumontwikkeling.allardstrijker.nl/>)
-
-[Linkedin](<https://www.linkedin.com/in/allardstrijker/>)
-
-<small>Je kunt contact met me opnemen via https://www.linkedin.com/in/allardstrijker/</small>
