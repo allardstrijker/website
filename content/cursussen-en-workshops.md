@@ -1,62 +1,144 @@
----
-layout: "course"
-title: "Publicaties en presentaties"
-nav_label: "Publicaties en presentaties"
-permalink: "/publicaties-en-presentaties/index.html"
-order: 5
-icon: "/assets/navigatie/site-publicaties-en-presentaties.webp"
-topics: [{"href": "#publicaties-2020", "label": "Vanaf 2020", "icon": "/assets/navigatie/prompts-onderwijs.webp", "source": "content/publicaties-en-presentaties.markdown"}, {"href": "#publicaties-2010", "label": "2010 tot 2019", "icon": "/assets/navigatie/prompts-onderwijs.webp", "source": "content/publicaties-en-presentaties.markdown"}, {"href": "#publicaties-2000", "label": "2000 tot 2009", "icon": "/assets/navigatie/prompts-onderwijs.webp", "source": "content/publicaties-en-presentaties.markdown"}, {"href": "#publicaties-1990", "label": "1990 tot 1999", "icon": "/assets/navigatie/prompts-onderwijs.webp", "source": "content/publicaties-en-presentaties.markdown"}]
----
+<div class="image-text">
 
-<div class="image-text" markdown="1">
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/website/blob/main/content/cursussen-en-workshops.md" aria-label="Bewerk ROC van Twente - AI in Toetsing (2026) in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/publicaties-en-presentaties.webp" alt=""></a></figure>
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/website/blob/main/content/publicaties-en-presentaties.markdown" aria-label="Bewerk Publicaties en presentaties in GitHub Dev" title="Bewerk in GitHub Dev"><img src="../assets/publicaties-en-presentaties.webp" alt=""></a></figure>
+<div class="image-text-body">
 
-<div class="image-text-body" markdown="1">
+<span id="h.i2itp15g0mr1"></span>
 
-<span id="h.csr4q8wofpu5"></span>
+### ROC van Twente - AI in Toetsing (2026) {#roc-van-twente-ai-in-toetsing-2026}
 
-Zie ook de blogs op [Media, Onderwijs &amp; Innovatie](<http://blog.allardstrijker.nl/>) voor actuele artikelen en [Diigo](<https://www.diigo.com/user/allardstrijker>) voor nieuwste ontwikkelingen. [Zie ook de bestanden op gDrive](<https://drive.google.com/drive/folders/1McRC_QId6QnOuNZa_qoVlxnKeB34tFnS?usp=sharing>)
+De workshop is ontworpen voor docenten en examinatoren van ROC van Twente om bewuste keuzes te maken over de inzet van toetsen met betrekking tot AI. Rollen: Ontwerper, ontwikkelaar, workshopbegeleider.
 
 </div>
 
 </div>
 
-<span id="publicaties-2020"></span>
+### Saxion - Hoe geef ik studenten les in AI? (2025-2026) {#saxion-hoe-geef-ik-studenten-les-in-ai-2025-2026}
 
-Strijker, A. (2026). Gebruikersevaluatie BYOD kwartiel 2 2025-2026 bij Saxion. Enschede: Saxion.
+De workshop is ontworpen voor onderwijsontwikkelaars, docenten en examinatoren van Saxion om bewuste keuzes te maken over de inzet AI met betrekking tot het geven van onderwijs. Rollen: Ontwerper, ontwikkelaar, workshopbegeleider.
 
-Strijker, A. (2025). Gebruikersevaluatie BYOD kwartiel 1 2025-2026 bij Saxion. Enschede: Saxion.
+### Saxion - Toets- en itemanalyse (2025) {#saxion-toets-en-itemanalyse-2025}
 
-Strijker, A, (2025). Studentenevaluatie toetsen op je eigen laptop (BYOD) Pilot Semester 3 2024-2025. Enschede: Saxion.
+De workshop is ontworpen voor medewerkers, onderwijsontwikkelaars, docenten en examinatoren van Saxion om bewuste keuzes te maken over de kwalitieit van toetsen.Rollen: Ontwerper, ontwikkelaar, workshopbegeleider.
 
-Strijker, A.  &amp; Van Vossen, L. (2024). [AI in het curriculumontwerp](<https://www.slideshare.net/slideshow/saxion-tlc-2024-11-12-ai-in-je-curriculumontwerp-owd-pptx/273340526>). Den Haag: Onderwijsdagen.
+### Saxion - Toets- en itemconstructie (2025) {#saxion-toets-en-itemconstructie-2025}
 
-Strijker A. &amp; Kist, L. (2024). [Onderzoek naar digitaal toetsen en toetsbeleidskaders: de cruciale rol van een Teaching and Learning Center (TLC)](<https://pretalx.surf.nl/surf-onderwijsdagen-2024/talk/DVX3F7/>). Den Haag: Onderwijsdagen.
+De workshop is ontworpen voor medewerkers, onderwijsontwikkelaars, docenten en examinatoren van Saxion om bewuste keuzes te maken over de inzet van toetsen. Rollen: Ontwerper, ontwikkelaar, workshopbegeleider.
 
-Strijker, A, (2024). Studentenevaluatie toetsen op je eigen laptop (BYOD) Pilot Semester 1 2024-2025. Enschede: Saxion.
+### Saxion - ePortfolio (2025-2026) {#saxion-eportfolio-2025-2026}
 
-Strijker, A, (2023). Studentenevaluatie toetsen op je eigen laptop (BYOD) Pilot 2023-2024. Enschede: Saxion.
+De workshop is ontworpen voor medewerkers, onderwijsontwikkelaars, docenten en examinatoren van Saxion om bewuste keuzes te maken over de inzet van portfolio's. Rollen: Ontwerper, ontwikkelaar, workshopbegeleider.
 
-Strijker, A. &amp; Rouwen, M. 2023 [Samenwerken in COPs: Kennisdeling binnen Saxion](<https://www.slideshare.net/slideshow/samenwerking-in-cops-kennisdeling-binnen-saxion-allard-strijker-saxion-owd23pdf/263461811>). Den Bosch: Onderwijsdagen.
+### Saxion - Generatieve AI in je vak en onderwijspraktijk (2024-2026) {#saxion-generatieve-ai-in-je-vak-en-onderwijspraktijk-2024-2026}
 
-Bosshardt - de Vries, A., Heidemann, P., Strijker, A., &amp; Timmers, C. (2023). Handreiking AI-gebruik voor studenten <small>(oorspronkelijke link niet beschikbaar)</small>. Enschede: Saxion.
+De workshop is ontworpen voor onderwijsontwikkelaars, docenten en examinatoren van Saxion om bewuste keuzes te maken over de inzet van AI met betrekking tot je beroep. Rollen: Ontwerper, ontwikkelaar, workshopbegeleider.
 
-Bosshardt - de Vries, A., Heidemann, P., Strijker, A., Timmers, C., &amp; Van Dijk, M. (2023). [Handreiking ChatGPT bij Saxion.](<https://saxion.sharepoint.com/sites/site000001/Nieuws%20Saxionbreed/Forms/AllItems.aspx?id=%2Fsites%2Fsite000001%2FNieuws%20Saxionbreed%2FNieuws%20Nederlands%20%2D%20studenten%20en%20medewerkers%2FHandreiking%20ChatGPT%20bij%20Saxion%5FNL%2Epdf&parent=%2Fsites%2Fsite000001%2FNieuws%20Saxionbreed%2FNieuws%20Nederlands%20%2D%20studenten%20en%20medewerkers>) Enschede: Saxion.
+### Saxion - Basisprincipes van AI en verantwoord gebruik (2024-2026) {#saxion-basisprincipes-van-ai-en-verantwoord-gebruik-2024-2026}
 
-Strijker, A. (2022). Studentenonderzoek naar flexibel toetsen - Toetsen op je eigen werkplek. Enschede: Saxion.
+De workshop is ontworpen voor onderwijsontwikkelaars, docenten en examinatoren van Saxion om bewuste keuzes te maken over de inzet van  AI. Rollen: Ontwerper, ontwikkelaar, workshopbegeleider.
 
-Strijker, A. &amp; van Vossen, L. (2022-05-30). Pilots peerfeedback - Onderzoeksresultaten. Festival: Leren van toetsen. Den Haag: InHolland.
+### Saxion - AI in Toetsing (2023-2026) {#saxion-ai-in-toetsing-2023-2026}
 
-Bosshardt - de Vries, A., Strijker, A., &amp; Timmers, C.. (2021). Visie op toetsing. Enschede: Saxion.
+De workshop is ontworpen voor onderwijskundigen, docenten en examinatoren van Saxion om bewuste keuzes te maken over de inzet van toetsen met betrekking tot AI. Rollen: Ontwerper, ontwikkelaar, workshopbegeleider.
 
-Strijker, A. (2021-11-12). Van toetsen onderwijs maken. [Herfstfestival 2021.](<https://teachinglearninglab.nl/herfstfestival-2021/>) Utrecht: Universiteit Utrecht.
+### Saxion - AI in het curriculumontwerp (2023-2026) {#saxion-ai-in-het-curriculumontwerp-2023-2026}
 
-Strijker, A. (2021). Online proctoring met Proctor exam voor Saxion. Enschede: Saxion.
+De workshop is ontworpen voor onderwijsontwikkelaars, docenten en examinatoren van Saxion om bewuste keuzes te maken over de inzet van AI met betrekking tot curriculumontwikkeling. Rollen: Ontwerper, ontwikkelaar, workshopbegeleider.
 
-Fisser, P., Heitink, M. &amp; Strijker, A. (2020). Authentic integration of Digital Literacy in education: development of a new curriculum and assessment tool. In . Gary H. Marks &amp; . Denise Schmidt-Crawford (Eds.), Proceedings of Society for Information Technology &amp; Teacher Education International Conference (pp. 1037-1047). Online: Association for the Advancement of Computing in Education (AACE). Retrieved April 14, 2020 from [https://www.learntechlib.org/primary/p/215886/](<https://www.learntechlib.org/primary/p/215886/>).
+### Saxion - Groepsopdrachten bij toetsing (2023-2026) {#saxion-groepsopdrachten-bij-toetsing-2023-2026}
 
-<span id="publicaties-2010"></span>
+De workshop is ontworpen voor onderwijsontwikkelaars, docenten en examinatoren van Saxion om bewuste keuzes te maken over de inzet van groepsopdrachten met betrekking tot toetsing. Rollen: Ontwerper, ontwikkelaar, workshopbegeleider.
+
+### International Visitor Leadership Program (IVLP) - Basisprincipes van AI en verantwoord gebruik (2023) {#international-visitor-leadership-program-ivlp-basisprincipes-van-ai-en-verantwoord-gebruik-2023}
+
+De workshop is ontworpen voor onderwijsadviseurs in Nederland om bewuste keuzes te maken over de inzet AI met betrekking tot het geven van onderwijs. Rollen: Ontwerper, ontwikkelaar, workshopbegeleider.
+
+### Saxion - Invloed van ChatGPT op toetsing - Hoe verder met AI in Onderwijs - ChatGPT en toetsing (2023) {#saxion-invloed-van-chatgpt-op-toetsing-hoe-verder-met-ai-in-onderwijs-chatgpt-en-toetsing-2023}
+
+De workshop is ontworpen voor docenten en examinatoren van Saxion om bewuste keuzes te maken over de inzet van toetsen met betrekking tot AI. Rollen: Ontwerper, ontwikkelaar, workshopbegeleider.
+
+### Saxion - Kennismaken met ChatGPT (2023) {#saxion-kennismaken-met-chatgpt-2023}
+
+Introductiecursus over de mogelijkheden van ChatGPT. Rollen: Ontwerper, workshopbegeleider.
+
+### Saxion - Formatief handelen (2022) {#saxion-formatief-handelen-2022}
+
+Workshop over het het inzetten van formatieve toetsen in het onderwijs. Rollen: Ontwerper, ontwikkelaar, workshopbegeleider.
+
+### SLO - Digitale geletterdheid in het onderwijs (2017) {#slo-digitale-geletterdheid-in-het-onderwijs-2017}
+
+Workhop over de inzet van digitale geletterdheid in het curriculum voor basis en voortgezet onderwijs. Rollen: Ontwerper, ontwikkelaar, workshopbegeleider.
+
+### SURFnet – Workshop 'Expert SURFgroepen' (2009) {#surfnet-workshop-expert-surfgroepen-2009}
+
+De workshop "Expert Workshop SURFgroepen" richt zich op deelnemers zoals ICTO–medwerkers, docenten en studenten uit het hoger onderwijs. Op basis van vragen van deelnemers wordt advies gegeven aan de hand van voorbeelden op basis van [SURFgroepen](<http://www.surfgroepen.nl/>). Rollen: Ontwerper, workshopbegeleider.
+
+### SURFnet – Workshop 'Inrichten van SURFgroepen voor het onderwijs' (2008-2009) {#surfnet-workshop-inrichten-van-surfgroepen-voor-het-onderwijs-2008-2009}
+
+De workshop 'Inrichten van SURFgroepen voor het onderwijs' richt zich op deelnemers zoals ICTO, docenten en studenten uit het hoger onderwijs. Rollen: Ontwerper, workshopbegeleider.
+
+### SURFnet – Workshop 'Inrichten van SURFgroepen voor projecten' (2008-2009) {#surfnet-workshop-inrichten-van-surfgroepen-voor-projecten-2008-2009}
+
+De workshop "Inrichten van SURFgroepen voor het projecten' richt zich op deelnemers zoals projectmanagers en projectleden en heeft als doel om een projectomgeving in te richten die verschillende projecten kan ondersteunen. Rollen: Ontwerper, workshopbegeleider.
+
+### Thales – Workshop 'Ontwikkelen van en Werken met Leerobjecten' (2005) {#thales-workshop-ontwikkelen-van-en-werken-met-leerobjecten-2005}
+
+De workshop 'Ontwikkelen van en Werken met Leerobjecten' is ontworpen voor Thales Training and Development om inzicht te geven in de mogelijkheden van het gebruik van leerobjecten. Rollen: Ontwerper, workshopbegeleider.
+
+### Digitale Universiteit - Workshop 'Ontwikkelen van en werken met leerobjecten' (2005) {#digitale-universiteit-workshop-ontwikkelen-van-en-werken-met-leerobjecten-2005}
+
+De workshop 'Ontwikkelen van en Werken met Leerobjecten' is ontworpen voor de Digitale Universiteit om inzicht te geven in de mogelijkheden van het gebruik van leerobjecten. Rollen: Ontwerper, workshopbegeleider.
+
+### Digitale Universiteit – Workshop 'Werken met metadata' (2005) {#digitale-universiteit-workshop-werken-met-metadata-2005}
+
+De  workshop 'Werken met metadata' is gericht op het belang van metadata, de relatie met leerobjecten en de wijze waarop cursusmateriaal kan worden voorzien van metadata. Rollen: Ontwerper, workshopbegeleider.
+
+### ProLearn - Workshop 'Strategies for reuse of learning objects' (2004) {#prolearn-workshop-strategies-for-reuse-of-learning-objects-2004}
+
+De workshop 'Strategies for reuse of learning objects' richt zich op de implementatiestrategie om hergebruik van leermiddelen te stimuleren. Rollen: Ontwerper, workshopbegeleider.
+
+### EDMM - 197021 Curriculum, Instructie en Media: Praktijkoriëntatie (2006-2007) {#edmm-197021-curriculum-instructie-en-media-praktijkorientatie-2006-2007}
+
+Vak in het 2e jaar van de Bachelor van de studie Educational Design, Management and Media (EDMM), Faculteit Gedragswetenschappen, Universiteit Twente. Rol: Ontwerper, ontwikkelaar, examinator.
+
+### TAET - 193050 Pedagogies for flexible learning supported by technology (2005-2006, 2006-2007) {#taet-193050-pedagogies-for-flexible-learning-supported-by-technology-2005-2006-2006-2007}
+
+Keuzevak voor de Mastertrack Technology Applications in Education and Training (TAET), Faculteit Gedragswetenschappen, Universiteit Twente. Rol: Ontwerper, ontwikkelaar, examinator.
+
+### HRD - 195043 Internet Technologies for Workplace Learning (2005-2006, 2006-2007) {#hrd-195043-internet-technologies-for-workplace-learning-2005-2006-2006-2007}
+
+Landscape course for the Mastertrack Human Resource Development (HRD), Faculteit Gedragswetenschappen, Universiteit Twente. Rollen: Ontwerper, ontwikkelaar, examinator.
+
+### TAET - 193055 Advanced Learning Tools (2005-2006) {#taet-193055-advanced-learning-tools-2005-2006}
+
+Elective course for the Mastertrack Technology Applications in Education and Training (TAET), Faculteit Gedragswetenschappen, Universiteit Twente. Rollen: Ontwerper, ontwikkelaar, examinator.
+
+### TAET - 193043 Complex systems for Learning and Knowledge Management (2004-2005, 2005-2006, 2006-2007) {#taet-193043-complex-systems-for-learning-and-knowledge-management-2004-2005-2005-2006-2006-2007}
+
+Basisvak voor de Mastertrack Technology Applications in Education and Training (TAET), Faculteit Gedragswetenschappen, Universiteit Twente. Rollen: Ontwerper, ontwikkelaar, examinator. docent.
+
+### EDMM - 193703 Complex Systems (1999-2000, 2000-2001, 2001-2002, 2003-2004, 2005-2006, 2006-2007) {#edmm-193703-complex-systems-1999-2000-2000-2001-2001-2002-2003-2004-2005-2006-2006-2007}
+
+Basisvak voor de Bachelor Educational Design Media and Management (EDMM), Faculteit Gedragswetenschappen, Universiteit Twente. Rollen: Ontwerper, ontwikkelaar, examinator.
+
+### EDMM - 197207 Technology &amp; Individual projects (2000-2001, 2001-2002, 2002-2003, 2003-2004) {#edmm-197207-technology-individual-projects-2000-2001-2001-2002-2002-2003-2003-2004}
+
+Keuzevak voor de Bachelor Educational Design Media and Management (EDMM), Faculteit Gedragswetenschappen, Universiteit Twente. Rollen: Ontwerper, ontwikkelaar, examinator.
+
+<div lang="en">
+
+<span id="h.xev76a3ev8cr"></span>
+
+## Publications and presentations {#publications-and-presentations}
+
+Zie ook de blogs op [Media, Onderwijs &amp; Innovatie](<http://blog.allardstrijker.nl/>) voor actuele artikelen en [Diigo](<https://www.diigo.com/user/allardstrijker>) voor nieuwste ontwikkelingen
+
+Strijker, A, (2021-11-12) Van toetsen onderwijs maken. Herfstfestival 2021. [Https://teachinglearninglab.nl/herfstfestival-2021/](<https://teachinglearninglab.nl/herfstfestival-2021/>)
+
+Strijker, A., De Vries, H. (2020-06-23). Update curriculum.nu en digitale geletterdheid. Online conferentie digitale geletterdheid voor vo-docenten [https://conferentiedigitalegeletterdheid.nl/update-curriculum-nu-en-digitale-geletterdheid/](<https://conferentiedigitalegeletterdheid.nl/update-curriculum-nu-en-digitale-geletterdheid/>)
+
+Fisser, P., Heitink, M. &amp; Strijker, A. (2020). Authentic integration of Digital Literacy in education: development of a new curriculum and assessment tool. In . Gary H. Marks &amp; . Denise Schmidt-Crawford (Eds.), Proceedings of Society for Information Technology &amp; Teacher Education International Conference (pp. 1037-1047). Online: Association for the Advancement of Computing in Education (AACE). Retrieved April 14, 2020 from [https://www.learntechlib.org/primary/p/215886/](<https://www.learntechlib.org/primary/p/215886/>)
 
 Fisser, P., &amp; Strijker, A. (2019). [Digitale geletterdheid in het basisonderwijs. Domeinbeschrijving ten behoeve van peilingsonderzoek](<https://slo.nl/publish/pages/13014/digitale-geletterdheid-in-het-basisonderwijs-domeinbeschrijving.pdf>). Enschede: SLO.
 
@@ -152,9 +234,7 @@ Strijker, A. (2010-11-25). [Leerlijnen in de praktijk](<http://www.slideshare.ne
 
 Strijker, A. (2010-10-06). [Learning Trajectories and repositories](<http://www.slideshare.net/allardstrijker/strijker-a-2010-1006-learning-trajectories-and-repositories>). [EdReNe](<http://edrene.org/>), 5th strategic seminar, Copenhagen, Denmark.
 
-Strijker, A. (2010). Leerlijnen en vocabulaires in de praktijk <small>(oorspronkelijke link niet beschikbaar)</small>. SLO, Enschede.
-
-<span id="publicaties-2000"></span>
+Strijker, A. (2010). [Leerlijnen en vocabulaires in de praktijk](<https://sites.google.com/a/allardstrijker.nl/professional/publications/Strijker%2CA.%282010%29.Leerlijnenenvocabulairesindepraktijk.pdf?attredirects=0>). SLO, Enschede.
 
 Strijker, A. (2009). [Leerlijnen en vocabulaires in de praktijk.](<http://www.slideshare.net/allardstrijker/strijker-a-2009-11-24-leerlijnen-en-vocabulaires-in-de-praktijk>) Presentatie voor stuurgroep "Programma stimulering digitaal leermateriaal". Zoetermeer.
 
@@ -182,7 +262,7 @@ Strijker, A., &amp; Fisser, P. (2006). [Implementing Portals in Higher Education
 
 Strijker, A. (2006-12-14). [Hergebruik van leermaterialen Waarom we het wel doen, maar toch niet willen](<http://pages.google.com/edit/allardstrijker/StrijkerA2006-12-14Hergebruikvanleermaterialen.pdf>). Presentation for Impuls Centrum voor onderwijsvernieuwing, Belgie. [Invited Speaker.](<http://pages.google.com/edit/allardstrijker/ImpulsCentrum2006.Videoconferentie_DelenLeerobjecten.pdf>) ([Video)](<http://www.impulscentrum.be/2006-12-14_Videoconferentiehergebruik.asp>)
 
-Fisser, P.H.G., Strijker, A., Wetterling, J. &amp; Pannekeet, K. (2006). [Ubiquitous Learning: Leren in een intelligente omgeving](<http://professional.allardstrijker.nl/publications/Fisser%2CP.H.G.%2CStrijker%2CA.%2CWetterling%2CJ.%26Pannekeet%2CK.%282006%29.UbiquitousLearning-Lerenineenintelligenteomgeving.pdf?attredirects=0>). Rapport in opdracht van de Digitale Universiteit. Utrecht.
+Fisser, P.H.G., Strijker, A., Wetterling, J. &amp; Pannekeet, K. (2006). [Ubiquitous Learning: Leren in een intelligente omgeving](<https://sites.google.com/a/allardstrijker.nl/professional/publications/Fisser%2CP.H.G.%2CStrijker%2CA.%2CWetterling%2CJ.%26Pannekeet%2CK.%282006%29.UbiquitousLearning-Lerenineenintelligenteomgeving.pdf?attredirects=0>). Rapport in opdracht van de Digitale Universiteit. Utrecht.
 
 Strijker, a. (2006-12-1). Educational Models Within The Leonardo S(t)imulation Project. <small>(oorspronkelijke link niet beschikbaar)</small> Presentatie voor stuurgroep Leonardo.
 
@@ -220,7 +300,7 @@ Benneker, F., Delchot, B., Ham, R., Pannenkeet, K., Schoonenboom, J., &amp; Stri
 
 Collis, B. and Strijker, A. (2004). [Technology and Human Issues in Reusing Learning Objects](<http://latigo.open.ac.uk/>). Journal of Interactive Media in Education, 2004 (4). Special Issue on the Educational Semantic Web. ISSN:1365-893X. \[[pdf](<http://pages.google.com/edit/allardstrijker/CollisB.andStrijkerA.2004.Technology.pdf>)\]
 
-Strijker, A. (2004). [Reuse of Learning Objects in Context: Technical and Human Aspects.](<https://research.utwente.nl/en/publications/reuse-of-learning-objects-in-context-technical-and-human-aspects>) PhD dissertation, Faculty of Behavioural Sciences, University of Twente, Enschede, Netherlands. ISBN 90-365-2090-9
+Strijker, A. (2004). [Reuse of Learning Objects in Context: Technical and Human Aspects.](<?pagina=reuse-of-learning-objects-in-context>) PhD dissertation, Faculty of Behavioural Sciences, University of Twente, Enschede, Netherlands. ISBN 90-365-2090-9
 
 Strijker, A. (2004, October 27). LLD Lunch and Learn session reuse. Presentation for SLC members, Shell Learning Centre, Noordwijkerhout, Netherlands. Invited speaker.
 
@@ -282,8 +362,6 @@ Strijker, A. (2000). Re-usability problems in large-scale content management of 
 
 Peters, O. &amp; Strijker, A. (2000, June 26). The Use of Streaming Video in Educational WWW Sites. Workshop Edmedia Montreal, Canada.
 
-<span id="publicaties-1990"></span>
-
 Strijker, A. (1999, 15 July). Templates for TeleTOP® and wireless Ericsson WAP. Presentation for Ericsson. University of Twente. Enschede. Invited speaker.
 
 Fisser, P., De Boer, W.F., Peters, O., Verheij, G. J., Strijker, A., &amp; Collis, B.(1998). Implementing telelearning: Decision support for instructors, the TeleTOP Project. In S. Banks, C. Graebner, &amp; D. McConnell, (Eds.), Networked lifelong learning: Innovative approaches to education and training through the Internet,, (pp. 2.10-2.14). Sheffield, UK: University of Sheffield. ISBN 1-899 323051
@@ -294,32 +372,6 @@ Beek, B., Boot, B., Strijker, A., &amp; Tankink, T. (1996). Ontwikkeling van de 
 
 Beek, B., Tankink, T., Strijker, A., &amp; Boot, B. (1996). De effecten van strategieën voor activatie van voorkennis bij het leren diagnostiseren van medische concepten. Onderzoeksopdracht. Faculteit TO, Universiteit Twente.
 
-[Fisser,P.H.G.,Strijker,A.,Wetterling,J.&amp;Pannekeet,K.(2006).UbiquitousLearning-Lerenineenintelligenteomgeving.pdf](<https://docs.google.com/viewer?a=v&pid=sites&srcid=YWxsYXJkc3RyaWprZXIubmx8cHJvZmVzc2lvbmFsfGd4OjU3MDc0OWJmMTc1MjZmZDQ>) (496k)Allard Strijker, 10 mrt 2010 21:24
+Č
 
-[Krukkert, D. Strijker, A. (2011-12-23) Vocabulaires op basis van een begrippenkader.docx](<https://docs.google.com/viewer?a=v&pid=sites&srcid=YWxsYXJkc3RyaWprZXIubmx8cHJvZmVzc2lvbmFsfGd4OjIwNDExZDFkNWY4NTYzOTQ>) (697k)Allard Strijker, 1 nov 2012 16:45
-
-[Roes, J. (2011-12-23) Beheer van begrippenkader en vocabulaires.docx](<https://docs.google.com/viewer?a=v&pid=sites&srcid=YWxsYXJkc3RyaWprZXIubmx8cHJvZmVzc2lvbmFsfGd4OjdmOTJkZmM5OGJhYjE0YjI>) (1794k)Allard Strijker, 1 nov 2012 16:53
-
-[Strijker A (2017 ) Workshop Digitale geletterdheid voor inspiratiedag decanen.pptx](<https://docs.google.com/viewer?a=v&pid=sites&srcid=YWxsYXJkc3RyaWprZXIubmx8cHJvZmVzc2lvbmFsfGd4OjNkMzQ3ZDBlOWYyMjUzZmE>) (5795k)Allard Strijker, 31 mei 2018 08:11
-
-[Strijker A (2017) SBL Webinar Digitale geletterdheid in het onderwijs.pptx](<https://docs.google.com/viewer?a=v&pid=sites&srcid=YWxsYXJkc3RyaWprZXIubmx8cHJvZmVzc2lvbmFsfGd4OjdjNDhjNTBhYmE4NGEzZGQ>) (8864k)Allard Strijker, 31 mei 2018 08:12
-
-[Strijker A (2019-02-12) Expertmeeting (v)mbo.pptx](<https://docs.google.com/viewer?a=v&pid=sites&srcid=YWxsYXJkc3RyaWprZXIubmx8cHJvZmVzc2lvbmFsfGd4OjUzNGE4ZjJjMzI4ZWQ0YTU>) (2883k)Allard Strijker, 27 jan 2020 12:36
-
-[Strijker, A. (2011-09-23) Consistentie, knelpunten en oplossingsrichtingen vocabulaires.docx](<https://docs.google.com/viewer?a=v&pid=sites&srcid=YWxsYXJkc3RyaWprZXIubmx8cHJvZmVzc2lvbmFsfGd4OjI5YzAzYjJjNmY1MTIyODc>) (851k)Allard Strijker, 29 okt 2012 09:17
-
-[Strijker, A. (2016) Minisymposium Computational Thinking.pptx](<https://docs.google.com/viewer?a=v&pid=sites&srcid=YWxsYXJkc3RyaWprZXIubmx8cHJvZmVzc2lvbmFsfGd4OjMyMWFhYTM1NjNkNThhZTU>) (3072k)Allard Strijker, 31 mei 2018 08:13
-
-[Strijker,A(2004)werkenmetmetadatainDUprojectenhandleiding.pdf](<https://docs.google.com/viewer?a=v&pid=sites&srcid=YWxsYXJkc3RyaWprZXIubmx8cHJvZmVzc2lvbmFsfGd4OjE2NTY0MDgxNzYxYTdlY2U>) (1027k)Allard Strijker, 2 mrt 2010 23:40
-
-[Strijker,A.&amp;vanLuik,B.(2009).Workshop-Surfgroepeninrichtenvoorprojecten.pdf](<https://docs.google.com/viewer?a=v&pid=sites&srcid=YWxsYXJkc3RyaWprZXIubmx8cHJvZmVzc2lvbmFsfGd4OjRiNzI0ZmNjMGNmOTIwOTE>) (871k)Allard Strijker, 9 jun 2010 21:00
-
-[Strijker,A.(2009-01-28).Workshop-InrichtenvanSURFgroepenvoorprojecten.ppt](<https://docs.google.com/viewer?a=v&pid=sites&srcid=YWxsYXJkc3RyaWprZXIubmx8cHJvZmVzc2lvbmFsfGd4OjIxZWFhNjJjMjk2MzMyM2Y>) (2359k)Allard Strijker, 9 jun 2010 21:01
-
-[Strijker,A.(2009-03-02).Workshop-InrichtenvanSURFgroepenvooronderwijs.pdf](<https://docs.google.com/viewer?a=v&pid=sites&srcid=YWxsYXJkc3RyaWprZXIubmx8cHJvZmVzc2lvbmFsfGd4OjU5MWNhMjQ3YzUzMjY5MjM>) (840k)Allard Strijker, 9 jun 2010 21:00
-
-[Strijker,A.(2009-03-05).Workshop-InrichtenvanSURFgroepenvooronderwijs.ppt](<https://docs.google.com/viewer?a=v&pid=sites&srcid=YWxsYXJkc3RyaWprZXIubmx8cHJvZmVzc2lvbmFsfGd4OjZhZWMxMzJmNDE1MTlhZGQ>) (2507k)Allard Strijker, 9 jun 2010 21:05
-
-[Strijker,A.(2009-11-24).Leerlijnenenvocabulairesindepraktijk.ppt](<https://docs.google.com/viewer?a=v&pid=sites&srcid=YWxsYXJkc3RyaWprZXIubmx8cHJvZmVzc2lvbmFsfGd4OmY5NWY2YTRmN2QwM2M0MQ>) (3477k)Allard Strijker, 9 jun 2010 21:12
-
-[Strijker,A.(2010).Leerlijnenenvocabulairesindepraktijk.pdf](<https://docs.google.com/viewer?a=v&pid=sites&srcid=YWxsYXJkc3RyaWprZXIubmx8cHJvZmVzc2lvbmFsfGd4OjZhODdjMDM3YWVmNmM1M2Y>) (3432k)
+</div>

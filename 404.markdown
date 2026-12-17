@@ -1,0 +1,11 @@
+---
+layout: null
+permalink: /404.html
+---
+<script>
+const root="/";
+const paths={"index.html": "startpagina", "digitale-geletterdheid-en-ai/index.html": "digitale-geletterdheid-en-ai", "digitale-geletterdheid-en-ai": "digitale-geletterdheid-en-ai", "projecten/index.html": "projecten", "projecten": "projecten", "cursussen-en-workshops/index.html": "cursussen-en-workshops", "cursussen-en-workshops": "cursussen-en-workshops", "publicaties-en-presentaties/index.html": "publicaties-en-presentaties", "publicaties-en-presentaties": "publicaties-en-presentaties", "reuse-of-learning-objects-in-context/index.html": "reuse-of-learning-objects-in-context", "reuse-of-learning-objects-in-context": "reuse-of-learning-objects-in-context", "proefschrift/index.html": "reuse-of-learning-objects-in-context", "proefschrift": "reuse-of-learning-objects-in-context", "home/index.html": "startpagina", "home": "startpagina"};
+const path=decodeURIComponent(location.pathname.slice(root.length)).replace(/\/$/,'');
+if(Object.hasOwn(paths,path))location.replace(root+'?pagina='+encodeURIComponent(paths[path])+location.hash);
+</script>
+<p>Pagina niet gevonden. <a href="/">Naar de startpagina</a></p>

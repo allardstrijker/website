@@ -1,0 +1,158 @@
+{
+  "repo": "website",
+  "pages": [
+    {
+      "id": "startpagina",
+      "title": "Allard Strijker",
+      "label": "Startpagina",
+      "icon": "assets/navigatie/site-home.webp",
+      "topics": [
+        {
+          "href": "#ai-en-toetsing",
+          "label": "AI en toetsing",
+          "icon": "assets/navigatie/site-home.webp"
+        },
+        {
+          "href": "#ontwikkelingsgericht-en-geintegreerd-toetsen",
+          "label": "Ontwikkelingsgericht en geïntegreerd toetsen",
+          "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp"
+        },
+        {
+          "href": "#achtergrond-en-expertise",
+          "label": "Achtergrond en expertise",
+          "icon": "assets/navigatie/prompts-onderwijs.webp"
+        },
+        {
+          "href": "#digitale-leer-en-werkomgevingen",
+          "label": "Digitale leer- en werkomgevingen",
+          "icon": "assets/navigatie/prompts-onderwijs.webp"
+        },
+        {
+          "href": "#promotie-en-eerdere-projecten",
+          "label": "Promotie en eerdere projecten",
+          "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp"
+        },
+        {
+          "href": "#opleiding-en-begin-carriere",
+          "label": "Opleiding en begin carrière",
+          "icon": "assets/navigatie/prompts-onderwijs.webp"
+        }
+      ]
+    },
+    {
+      "id": "digitale-geletterdheid-en-ai",
+      "title": "Digitale geletterdheid en AI",
+      "label": "Digitale geletterdheid en AI",
+      "icon": "assets/navigatie/site-digitale-geletterdheid-en-ai.webp",
+      "topics": [
+        {
+          "href": "#online-cursus-digitale-geletterdheid-en-ai",
+          "label": "Online cursus digitale geletterdheid en AI",
+          "icon": "assets/navigatie/site-digitale-geletterdheid-en-ai.webp"
+        },
+        {
+          "href": "#digitale-geletterdheid-in-het-hoger-onderwijs",
+          "label": "Digitale geletterdheid in het hoger onderwijs",
+          "icon": "assets/navigatie/site-digitale-geletterdheid-en-ai-2.webp"
+        },
+        {
+          "href": "#algemene-vaardigheden",
+          "label": "Algemene vaardigheden",
+          "icon": "assets/navigatie/site-algemene-vaardigheden.webp"
+        }
+      ]
+    },
+    {
+      "id": "projecten",
+      "title": "Projecten",
+      "label": "Projecten",
+      "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp",
+      "topics": [
+        {
+          "href": "#saxion-accreditatie-en-curricululumvernieuwing-opleiding-facility-management-2026",
+          "label": "Projecten 2020 tot 2029",
+          "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp"
+        },
+        {
+          "href": "#slo-curriculum-nu-2018-2019",
+          "label": "Projecten 2010 tot 2019",
+          "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp"
+        },
+        {
+          "href": "#slo-leerplan-in-beeld-2009",
+          "label": "Projecten 2000 tot 2009",
+          "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp"
+        },
+        {
+          "href": "#surf-alpha-beta-1999-2001",
+          "label": "Projecten 1990 tot 1999",
+          "icon": "assets/navigatie/prompts-curriculumontwikkeling.webp"
+        }
+      ]
+    },
+    {
+      "id": "cursussen-en-workshops",
+      "title": "Cursussen en workshops",
+      "label": "Cursussen en workshops",
+      "icon": "assets/navigatie/site-publicaties-en-presentaties.webp",
+      "topics": [
+        {
+          "href": "#roc-van-twente-ai-in-toetsing-2026",
+          "label": "Workshops",
+          "icon": "assets/navigatie/site-publicaties-en-presentaties.webp"
+        },
+        {
+          "href": "#publications-and-presentations",
+          "label": "Publications and presentations",
+          "icon": "assets/navigatie/prompts-onderwijs.webp"
+        }
+      ]
+    },
+    {
+      "id": "publicaties-en-presentaties",
+      "title": "Publicaties en presentaties",
+      "label": "Publicaties en presentaties",
+      "icon": "assets/navigatie/site-publicaties-en-presentaties.webp",
+      "topics": [
+        {
+          "href": "#publicaties-2020",
+          "label": "Vanaf 2020",
+          "icon": "assets/navigatie/prompts-onderwijs.webp"
+        },
+        {
+          "href": "#publicaties-2010",
+          "label": "2010 tot 2019",
+          "icon": "assets/navigatie/prompts-onderwijs.webp"
+        },
+        {
+          "href": "#publicaties-2000",
+          "label": "2000 tot 2009",
+          "icon": "assets/navigatie/prompts-onderwijs.webp"
+        },
+        {
+          "href": "#publicaties-1990",
+          "label": "1990 tot 1999",
+          "icon": "assets/navigatie/prompts-onderwijs.webp"
+        }
+      ]
+    },
+    {
+      "id": "reuse-of-learning-objects-in-context",
+      "title": "Reuse of Learning Objects in Context: Technical and Human Aspects",
+      "label": "Reuse of Learning Objects in Context",
+      "icon": "assets/navigatie/prompts-onderwijs.webp",
+      "topics": [
+        {
+          "href": "#dissertation-summary",
+          "label": "Dissertation Summary",
+          "icon": "assets/navigatie/prompts-onderwijs.webp"
+        },
+        {
+          "href": "#samenvatting-proefschrift",
+          "label": "Samenvatting proefschrift",
+          "icon": "assets/navigatie/prompts-onderzoek.webp"
+        }
+      ]
+    }
+  ]
+}

@@ -1,20 +1,10 @@
----
-layout: "course"
-title: "Reuse of Learning Objects in Context: Technical and Human Aspects"
-nav_label: "Reuse of Learning Objects in Context"
-permalink: "/reuse-of-learning-objects-in-context/index.html"
-order: 6
-icon: "/assets/navigatie/prompts-onderwijs.webp"
-topics: [{"href": "#dissertation-summary", "label": "Dissertation Summary", "icon": "/assets/navigatie/prompts-onderwijs.webp", "source": "content/reuse-of-learning-objects-in-context.markdown"}, {"href": "#samenvatting-proefschrift", "label": "Samenvatting proefschrift", "icon": "/assets/navigatie/prompts-onderzoek.webp", "source": "content/reuse-of-learning-objects-in-context.markdown"}]
----
-
 <span id="h.cnnp8pvlqpge"></span>
 
 Strijker, A. (2004). [Reuse of Learning Objects in Context: Technical and Human Aspects](<https://research.utwente.nl/en/publications/reuse-of-learning-objects-in-context-technical-and-human-aspects>). PhD dissertation, Faculty of Behavioural Sciences, University of Twente, Enschede, Netherlands. ISBN 90-365-2090-9
 
 <span id="h.ofis106qthib"></span>
 
-<div lang="en" markdown="1">
+<div lang="en">
 
 ## **Dissertation Summary** {#dissertation-summary}
 

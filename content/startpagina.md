@@ -1,18 +1,8 @@
----
-layout: "course"
-title: "Allard Strijker"
-nav_label: "Startpagina"
-permalink: "/index.html"
-order: 1
-icon: "/assets/navigatie/site-home.webp"
-topics: [{"href": "#ai-en-toetsing", "label": "AI en toetsing", "icon": "/assets/navigatie/site-home.webp", "source": "content/startpagina.markdown"}, {"href": "#ontwikkelingsgericht-en-geintegreerd-toetsen", "label": "Ontwikkelingsgericht en geïntegreerd toetsen", "icon": "/assets/navigatie/prompts-curriculumontwikkeling.webp", "source": "content/startpagina.markdown"}, {"href": "#achtergrond-en-expertise", "label": "Achtergrond en expertise", "icon": "/assets/navigatie/prompts-onderwijs.webp", "source": "content/startpagina.markdown"}, {"href": "#digitale-leer-en-werkomgevingen", "label": "Digitale leer- en werkomgevingen", "icon": "/assets/navigatie/prompts-onderwijs.webp", "source": "content/startpagina.markdown"}, {"href": "#promotie-en-eerdere-projecten", "label": "Promotie en eerdere projecten", "icon": "/assets/navigatie/prompts-curriculumontwikkeling.webp", "source": "content/startpagina.markdown"}, {"href": "#opleiding-en-begin-carriere", "label": "Opleiding en begin carrière", "icon": "/assets/navigatie/prompts-onderwijs.webp", "source": "content/startpagina.markdown"}]
----
+<div class="image-text">
 
-<div class="image-text" markdown="1">
+<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/website/blob/main/content/startpagina.md" aria-label="Bewerk AI en toetsing in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/home.webp" alt="Allard Strijker"></a></figure>
 
-<figure class="image-text-figure"><a class="image-text-art" href="https://github.dev/allardstrijker/website/blob/main/content/startpagina.markdown" aria-label="Bewerk AI en toetsing in GitHub Dev" title="Bewerk in GitHub Dev"><img src="assets/home.webp" alt="Allard Strijker"></a></figure>
-
-<div class="image-text-body" markdown="1">
+<div class="image-text-body">
 
 <span id="h.wxgctqi6bbf6"></span>
 

@@ -1,13 +1,3 @@
----
-layout: "course"
-title: "Projecten"
-nav_label: "Projecten"
-permalink: "/projecten/index.html"
-order: 3
-icon: "/assets/navigatie/prompts-curriculumontwikkeling.webp"
-topics: [{"href": "#saxion-accreditatie-en-curricululumvernieuwing-opleiding-facility-management-2026", "label": "Projecten 2020 tot 2029", "icon": "/assets/navigatie/prompts-curriculumontwikkeling.webp", "source": "content/projecten.markdown"}, {"href": "#slo-curriculum-nu-2018-2019", "label": "Projecten 2010 tot 2019", "icon": "/assets/navigatie/prompts-curriculumontwikkeling.webp", "source": "content/projecten.markdown"}, {"href": "#slo-leerplan-in-beeld-2009", "label": "Projecten 2000 tot 2009", "icon": "/assets/navigatie/prompts-curriculumontwikkeling.webp", "source": "content/projecten.markdown"}, {"href": "#surf-alpha-beta-1999-2001", "label": "Projecten 1990 tot 1999", "icon": "/assets/navigatie/prompts-curriculumontwikkeling.webp", "source": "content/projecten.markdown"}]
----
-
 <span id="h.1vvqsno5nuj2"></span>
 
 ### Saxion - Accreditatie en curricululumvernieuwing  opleiding Facility Management (2026) {#saxion-accreditatie-en-curricululumvernieuwing-opleiding-facility-management-2026}
