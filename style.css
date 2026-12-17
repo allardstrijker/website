@@ -159,3 +159,39 @@ figure img { display: block; width: 100%; height: auto; }
 .archive-entry { scroll-margin-top: 1rem; }
 .archive-entry + .archive-entry { margin-top: .6rem; }
 .content .archive-entry p { margin: 0 0 .3em; }
+
+/* Afbeelding en bijbehorende tekst */
+.content .image-text {
+  display: grid;
+  grid-template-columns: minmax(0, min(30%, 13rem)) minmax(0, 1fr);
+  align-items: start;
+  gap: 1rem;
+  margin: 0 0 1rem;
+  padding: clamp(.75rem, 2vw, 1rem);
+  border: 1px solid var(--border, #dfcec6);
+  border-radius: .6rem;
+  background: #fff;
+}
+.content .image-text > figure {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+.content .image-text img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: .35rem;
+}
+.content .image-text-body { min-width: 0; overflow-wrap: anywhere; }
+.content .image-text-body > :is(h2,h3,h4,p):first-of-type { margin-top: 0; }
+.content .image-text-body > :last-child { margin-bottom: 0; }
+
+@media (max-width: 640px) {
+  .content .image-text {
+    grid-template-columns: minmax(0, 1fr);
+    gap: .75rem;
+  }
+  .content .image-text > figure { width: min(100%, 12rem); }
+}
